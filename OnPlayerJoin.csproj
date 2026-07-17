@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <OutputType>Library</OutputType> <!-- Изменено с Exe на Library -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Обновляем версию TShock для 1.4.5.6 -->
+    <PackageReference Include="TShock" Version="6.1.0" />
+  </ItemGroup>
+
+</Project>
